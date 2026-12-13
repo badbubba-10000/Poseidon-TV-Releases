@@ -1,76 +1,63 @@
-<div align="center">
-
-<img src="get-etv-banner.png" alt="GET ETV official logo" width="420">
-
-# GET ETV
-
-### Personalized Entertainment
-
-Free, customizable entertainment for Windows, Android, Android TV and Google TV, with a Navy-inspired identity.
-
-![Version](https://img.shields.io/badge/Version-2.14.0-blue)
-![Build](https://img.shields.io/badge/Build-17-blue)
-![Windows](https://img.shields.io/badge/Windows-x64-0078D4)
-![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84)
-![License](https://img.shields.io/badge/License-GPLv3-green)
-![Price](https://img.shields.io/badge/Price-Free-brightgreen)
-
-## Official Downloads
-
-[![Windows](https://img.shields.io/badge/Download-Windows_Installer-0078D4?style=for-the-badge&logo=windows)](https://github.com/badbubba-10000/GET-ETV-Releases/releases/latest)
-
-[![Android](https://img.shields.io/badge/Download-Universal_Android_APK-3DDC84?style=for-the-badge&logo=android)](https://github.com/badbubba-10000/GET-ETV-Releases/releases/latest)
-
-[Latest Release](https://github.com/badbubba-10000/GET-ETV-Releases/releases/latest) | [All Releases](https://github.com/badbubba-10000/GET-ETV-Releases/releases) | [Report an Issue](https://github.com/badbubba-10000/GET-ETV-Releases/issues)
-
-</div>
+<p align="center"><img src="branding/ocean-storm.webp" alt="Poseidon TV ocean storm artwork" width="100%"></p>
+<p align="center"><img src="branding/poseidon-logo.png" alt="Poseidon TV emblem" width="260"></p>
+<h1 align="center">Poseidon TV</h1>
+<p align="center"><strong>Personalized Entertainment</strong></p>
+<p align="center">Free, customizable entertainment for Windows, Android, Android TV and Google TV.</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Version-2.14.0-0891b2?style=flat-square" alt="Version">
+<img src="https://img.shields.io/badge/Build-17-7545d1?style=flat-square" alt="Build">
+<img src="https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square" alt="Windows">
+<img src="https://img.shields.io/badge/Android-Universal-169b62?style=flat-square" alt="Android">
+<img src="https://img.shields.io/badge/License-GPLv3-3294ad?style=flat-square" alt="GPLv3">
+<img src="https://img.shields.io/badge/Price-Free-7545d1?style=flat-square" alt="Free">
+</p>
+<h2 align="center">Official Downloads</h2>
+<p align="center"><a href="https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.14.0%2B17/GET-ETV-2.14.0-Build-17-Setup.exe"><img src="https://img.shields.io/badge/Download-Windows%20Installer-0078D4?style=for-the-badge" alt="Download Windows installer"></a><br><a href="https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.14.0%2B17/GET-ETV-2.14.0-Build-17.apk"><img src="https://img.shields.io/badge/Download-Universal%20Android%20APK-169b62?style=for-the-badge" alt="Download Android APK"></a></p>
+<p align="center"><a href="https://poseidontv.net">Official website</a> · <a href="https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/tag/v2.14.0%2B17">Latest release</a> · <a href="https://github.com/badbubba-10000/Poseidon-TV-Releases/releases">All releases</a> · <a href="https://github.com/badbubba-10000/Poseidon-TV-Releases/issues">Report an issue</a></p>
 
 ---
 
-## About GET ETV
+## About Poseidon TV
 
-GET ETV is a free entertainment player combining customizable dashboards, appearance controls, media organization and playback with its own Navy-inspired identity. Users can personalize their experience without changing the official application name, logo or icon.
+Formerly GET ETV, Poseidon TV is a free media player combining customizable dashboards, appearance controls, media organization and playback with an ocean-inspired identity. Users can personalize their experience without changing the official application name, logo or icon. Bring your own authorized media sources; subscriptions and content are not included.
 
-GET ETV does not supply IPTV subscriptions or entertainment content. Bring your own authorized media sources.
-
-## Release Information
+## Release information
 
 | Information | Details |
 |---|---|
-| Stable version | 2.14.0 |
-| Build | 16 |
-| Release name | Adaptive Experience Update |
+| Latest published version | 2.14.0 |
+| Build | 17 |
+| Release | Poseidon TV 2.14.0 - Adaptive Experience Update |
 | Release tag | `v2.14.0+17` |
 | Distribution | GitHub Releases |
-| License | GNU GPLv3 |
+| License | GNU GPLv3; see applicable notices |
 | Price | Free |
 
-## What's New in Build 17
+> The current downloads are legacy GET ETV Build 17 packages. The Poseidon TV Build 18 update will appear here after publication.
 
-- Full vertically scrollable Movies and Series catalogs, including category browsing.
-- Twelve catalog presentation modes and independent Movies and Series layout preferences.
-- Expanded entertainment organization, collections, watchlists and discovery controls.
-- Redesigned Settings and appearance workspaces, preset previews and color controls.
-- Device-specific appearance preferences and improved appearance recovery workflows.
-- Optional appearance-only update reset and clearer factory reset controls.
-- Catalog, download interface and navigation improvements.
+[Release notes](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/tag/v2.14.0%2B17) · [Checksums](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.14.0%2B17/SHA256SUMS.txt) · [Corresponding source](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.14.0%2B17/GET-ETV-2.14.0-Build-17-Corresponding-Source.zip)
 
-See the [release notes](https://github.com/badbubba-10000/GET-ETV-Releases/releases/tag/v2.14.0%2B16) for details.
+## What's new
+
+- Responsive interface and device-specific appearance controls.
+- Search artwork and mobile playback control improvements.
+- Expanded Demo Mode and updated Legal & Privacy notice.
+- Separate Windows legal and GPL license pages.
 
 ## Features
 
 ### Entertainment
 
 - User-supplied IPTV sources and Xtream Codes-compatible accounts.
-- Live TV, movie and series browsing and playback.
+- Live TV, movies and series browsing and playback.
 - Favorites, viewing history, collections and watchlists.
 - Current and upcoming program information and background EPG processing.
 - DVR and recording management, subject to source compatibility.
 - Download management and available media information and ratings.
 
-Unlike BattleStation TV, GET ETV does not expose a dedicated TV Guide screen or Guide timeline.
+Unlike BattleStation TV, Poseidon TV does not expose a dedicated TV Guide screen or timeline.
 
-### Movies and Series Display Options
+### Movies and series display options
 
 | Display mode | Description |
 |---|---|
@@ -92,149 +79,114 @@ Unlike BattleStation TV, GET ETV does not expose a dedicated TV Guide screen or 
 - Customizable dashboards and widgets.
 - Adjustable interface colors and backgrounds.
 - Appearance presets, profiles, theme import and export.
-- Device-specific layout preferences and discoverable appearance rewards.
-- Navy-inspired application identity.
+- Device-specific layouts and discoverable appearance rewards.
+- Ocean-inspired official branding.
 
-### Software Updates and Recovery
+### Software updates and recovery
 
 - Integrated GitHub release checks and manual update checks.
 - Configurable update notifications and compatible package selection.
 - Download checksum verification and platform-specific installation workflows.
-- Backup and recovery options, including optional appearance-only reset during supported update workflows.
+- Backup and recovery options, including optional appearance-only reset in supported update workflows.
 
-## Supported Platforms
+## Supported platforms
 
-| Platform | Status | Installation package |
+| Platform | Status | Package |
 |---|---|---|
-| Windows 10/11 x64 | Supported | Windows Setup EXE |
-| Android phones | Supported | Universal APK |
-| Android tablets | Supported | Universal APK |
-| Android TV | Supported | Universal APK |
-| Google TV | Supported | Universal APK |
+| Windows 10/11 x64 | Supported | Setup EXE |
+| Android phones and tablets | Supported | Universal APK |
+| Android TV / Google TV | Supported | Universal APK |
 | Android x86-64 emulators | Supported architecture | Universal APK |
-| Linux desktop | Planned — not yet available | — |
+| Linux desktop | Planned, not distributed here | — |
+| Amazon Fire OS / Vega OS | Planned, not verified for release | — |
 | Windows 32-bit | Not supported | — |
 | Windows ARM64 | No native build | — |
 | Apple platforms | Not distributed | — |
 | Roku | Not supported | — |
 
-### Android Architectures
+### Android architectures
 
-| Architecture | Included in universal APK |
+| Architecture | Included in Universal APK |
 |---|---|
-| ARM32 (`armeabi-v7a`) | Yes |
-| ARM64 (`arm64-v8a`) | Yes |
-| x86-64 (`x86_64`) | Yes |
+| ARM32 (armeabi-v7a) | Yes |
+| ARM64 (arm64-v8a) | Yes |
+| x86-64 (x86_64) | Yes |
 | x86 32-bit | No |
 
-Android 8.0 (API 26) or newer is required. Device, playback and provider compatibility may vary.
-
-## Installation
-
-Download from the [official Releases page](https://github.com/badbubba-10000/GET-ETV-Releases/releases/latest). Each release provides one Windows installer and one universal Android APK; separate mobile and TV APKs are no longer distributed for Build 17.
-
-### Windows
-
-1. Download the Windows Setup EXE and its checksum.
-2. Close the existing application if updating.
-3. Verify the file and run the installer.
-4. Follow the setup prompts.
-
-Windows may display a publisher security warning if the installer is not signed by a trusted Windows publisher. Verify the download and its origin before proceeding.
-
-### Android Phones and Tablets
-
-1. Download the universal APK.
-2. Open it with Android's package installer.
-3. Allow installation from the selected source if required.
-4. Install over an existing compatible installation to retain data. Back up important settings first.
-
-### Android TV and Google TV
-
-Use the **same universal APK**. Transfer or download it to your device and open it with a compatible package installer. The interface adapts to supported device layouts.
-
-## SHA-256 File Verification
-
-Each release provides individual `.sha256` files and a combined `SHA256SUMS.txt`. These help detect incomplete or altered downloads; they are not substitutes for a trusted source or digital signature.
-
-For example, in PowerShell, from the folder containing the downloaded file:
-
-```powershell
-Get-FileHash .\GET-ETV-2.14.0-Build-17-Setup.exe -Algorithm SHA256
-Get-FileHash .\GET-ETV-2.14.0-Build-17.apk -Algorithm SHA256
-```
-
-Compare the results with the published checksums. If they differ, do not install the file.
-
-## Privacy
-
-GET ETV is designed without developer-operated advertising or usage analytics. Network communication may occur for configured IPTV sources, GitHub updates, optional cloud functionality and supported media information services. Never publish IPTV credentials, passwords, authentication tokens or other private information.
-
-## IPTV Disclaimer
-
-GET ETV is a media player only. It does not provide, host, sell or distribute IPTV subscriptions, channels, movies or television series. Users must supply authorized sources and comply with applicable laws and provider terms.
-
-## Open Source and Attribution
-
-GET ETV is derived from [BattleStation TV](https://github.com/badbubba-10000/BattleStation-TV) and [IPTVMac](https://github.com/Goelir/IPTVMac), originally developed by Goelir and contributors.
-
-Applicable original copyright notices, GNU GPLv3 licensing, modification notices and third-party acknowledgements remain in force. GET ETV is independently maintained and is not endorsed by the original IPTVMac developers.
-
-Corresponding source for distributed GPL-covered software must be made available in accordance with the license. GitHub-generated source archives should not be assumed to contain the complete corresponding application source. Contact the maintainer through the repository for source availability; do not submit private credentials.
-
-## Distribution and Support
-
-This repository is the official public distribution location for GET ETV. Private development infrastructure is separate from the public release repository.
-
-For reproducible problems, use [GitHub Issues](https://github.com/badbubba-10000/GET-ETV-Releases/issues) and include the application version, device model and operating system. Review the release notes for limitations. Never include sensitive account information.
-
----
-
-<div align="center">
-
-**GET ETV**
-
-Free. Customizable. Navy-inspired.
-
-</div>
-
-<!-- BUILD17-SUPPORT-START -->
-## Adaptive Experience Update - 2.14.0+17 (Beta)
-
-| Platform | Channel | Download |
-|---|---|---|
-| Windows x64 | Beta | [GET-ETV-2.14.0-Build-17-Setup.exe](https://github.com/badbubba-10000/GET-ETV-Releases/releases/download/v2.14.0+17/GET-ETV-2.14.0-Build-17-Setup.exe) |
-| Android universal | Beta | [GET-ETV-2.14.0-Build-17.apk](https://github.com/badbubba-10000/GET-ETV-Releases/releases/download/v2.14.0+17/GET-ETV-2.14.0-Build-17.apk) |
-
-[Checksums](https://github.com/badbubba-10000/GET-ETV-Releases/releases/download/v2.14.0+17/SHA256SUMS.txt) | [Corresponding source](https://github.com/badbubba-10000/GET-ETV-Releases/releases/download/v2.14.0+17/GET-ETV-2.14.0-Build-17-Corresponding-Source.zip)
+Android 8.0 (API 26) or newer is required, according to the existing compatibility documentation. Device, playback and provider compatibility may vary.
 
 ## Installation and updates
 
-**Windows:** Download the Setup EXE, close the running application, run setup and review the legal notice and license. Back up important settings before updating.
+### Windows
 
-**Android / Android TV / Google TV:** Download the universal APK from this repository. On compatible devices, allow installation from the trusted app used to open the APK. Install over the existing signed application if compatible; do not uninstall first without a backup.
+1. Download the Setup EXE and checksum from the official release.
+2. Close the existing application and back up important settings.
+3. Verify the file and run setup; review the license and legal notice.
+4. Follow the installation prompts.
 
-**Beta updates:** These releases are prereleases. If the app offers a beta update channel, enable it to receive beta updates; otherwise download the matching package manually. Never install the other edition as an update.
+Windows may display a publisher warning if the installer is not signed by a trusted Windows publisher. Verify its origin and checksum before proceeding.
+
+### Android phones and tablets
+
+1. Download the Universal APK.
+2. Open it with Android's package installer.
+3. Allow installation from the selected trusted source if necessary.
+4. Install over an existing compatible signed installation to retain data. Back up first; do not uninstall without a backup.
+
+### Android TV and Google TV
+
+Use the same Universal APK. Transfer or download it to the device and open it using a compatible package installer. The interface adapts to supported device layouts.
+
+### Upgrading from GET ETV
+
+Build 18 retains the previous Android application identity and signing continuity. New Windows installations use `PoseidonTV`; existing installations may retain their registered legacy directory for safe upgrades. Back up data before migrating. Never install BattleStation TV as an update to Poseidon TV.
+
+## SHA-256 file verification
+
+Each release provides individual `.sha256` files and a combined `SHA256SUMS.txt`. These detect altered or incomplete downloads but do not substitute for trusted origin or digital signatures.
+
+```powershell
+Get-FileHash -LiteralPath '.\GET-ETV-2.14.0-Build-17-Setup.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\GET-ETV-2.14.0-Build-17.apk' -Algorithm SHA256
+```
+
+Compare against the [published checksums](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.14.0%2B17/SHA256SUMS.txt). Do not install a file if its hash differs.
 
 ## Frequently asked questions and troubleshooting
 
-| Question or problem | What to try |
+| Question or issue | What to try |
 |---|---|
-| Does GET ETV include subscriptions or channels? | No. Supply your own authorized playlist or provider account. |
-| My playlist says expired. | Verify the expiration with your IPTV provider. The app cannot renew a provider subscription. |
-| My playlist is stuck syncing. | Allow large libraries time to load. If progress is frozen, close and reopen the app, then retry syncing. |
-| My playlist will not load. | Check the provider URL, credentials, internet connection and provider service status. |
-| One channel or movie will not play. | Try another stream. If only one fails, ask your provider about that stream. |
-| Playback buffers. | Check the network, try another stream and restart the app. |
-| TV guide is empty. | Refresh the EPG and confirm your provider supplies guide data. |
+| Does Poseidon TV include channels or subscriptions? | No. Supply your own authorized media sources. |
+| My subscription says expired. | Contact your IPTV provider; the app cannot renew subscriptions. |
+| Playlist sync is stuck. | Allow time for large libraries, then reopen and retry if frozen. |
+| Playlist will not load. | Check provider address, credentials, connection and provider availability. |
+| One stream will not play. | Try another stream; contact your provider if only one fails. |
+| Playback buffers. | Check your network, try another stream and restart the app. |
+| Program information is missing. | Refresh program data and check whether your provider supplies EPG information. |
 | Artwork is missing. | Refresh the library and check metadata settings and network access. |
-| Settings are not syncing. | Check your sync account, connection and selected sync options. |
-| APK will not install. | Check device compatibility, storage, package signature and permission to install from the trusted source. |
-| How do I report a problem? | Include version, platform, steps to reproduce and sanitized diagnostics. Never post passwords, tokens or playlist URLs containing credentials. |
-| Is this a finished release? | No. It is beta software; bugs and compatibility issues remain possible. |
+| Settings are not syncing. | Check your account, network and selected sync options. |
+| APK will not install. | Check device compatibility, storage, signing identity and installation permissions. |
+| Old icon still appears. | Recreate the shortcut or refresh the launcher if it retains a cached icon. |
+| How do I report a problem? | Include version, device, OS, reproduction steps and sanitized diagnostics. |
+| Is this a finished release? | Development continues; bugs and compatibility limitations may remain. |
 
-## Privacy and licensing
+## Privacy
 
-Review the application Legal & Privacy notice and applicable license documents. IPTV content is not included. Back up settings before resetting data. Applicable GPL rights and third-party license terms remain unaffected. Source and checksums are linked above.
+Poseidon TV is designed without developer-operated advertising or usage analytics. Network communication may occur for configured IPTV sources, GitHub updates, optional cloud functionality and supported media information services. Never publish IPTV credentials, passwords, authentication tokens or other private information.
 
-<!-- BUILD17-SUPPORT-END -->
+## IPTV disclaimer
+
+Poseidon TV is a media player only. It does not provide, host, sell or distribute IPTV subscriptions, channels, movies or television series. Users must supply authorized sources and comply with applicable laws and provider terms.
+
+## Open source and attribution
+
+Poseidon TV (formerly GET ETV) is derived from [BattleStation TV](https://github.com/badbubba-10000/BattleStation-TV) and IPTVMac, originally developed by Goelir and contributors. Applicable original copyright notices, GNU GPLv3 licensing, modification notices and third-party acknowledgements remain in force. Poseidon TV is independently maintained and is not endorsed by the original IPTVMac developers.
+
+Corresponding source for distributed GPL-covered software must be made available under the applicable license. GitHub-generated archives of this distribution repository are not necessarily the complete corresponding application source. Use the [corresponding source package](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.14.0%2B17/GET-ETV-2.14.0-Build-17-Corresponding-Source.zip) for the published release. See the original legal and license notices included with the packages.
+
+## Distribution and support
+
+This is the official public distribution repository for Poseidon TV. Private development infrastructure is separate. Visit [poseidontv.net](https://poseidontv.net) or use [GitHub Issues](https://github.com/badbubba-10000/Poseidon-TV-Releases/issues) to report reproducible problems. Never submit sensitive account information.
+
+---
+<p align="center"><strong>POSEIDON TV</strong><br>Free. Customizable. Ocean-inspired.</p>
