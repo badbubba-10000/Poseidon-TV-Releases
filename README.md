@@ -1,4 +1,3 @@
-<p align="center"><img src="branding/ocean-storm.webp" alt="Poseidon TV ocean storm artwork" width="100%"></p>
 <p align="center"><img src="branding/poseidon-logo.png" alt="Poseidon TV emblem" width="260"></p>
 <h1 align="center">Poseidon TV</h1>
 <p align="center"><strong>Personalized Entertainment</strong></p>
