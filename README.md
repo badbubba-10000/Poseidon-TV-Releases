@@ -3,16 +3,16 @@
 <p align="center"><strong>Personalized Entertainment</strong></p>
 <p align="center">Free, customizable entertainment for Windows, Android, Android TV and Google TV.</p>
 <p align="center">
-<img src="https://img.shields.io/badge/Version-2.14.0-0891b2?style=flat-square" alt="Version">
-<img src="https://img.shields.io/badge/Build-17-7545d1?style=flat-square" alt="Build">
+<img src="https://img.shields.io/badge/Version-2.15.0-0891b2?style=flat-square" alt="Version">
+<img src="https://img.shields.io/badge/Build-18-7545d1?style=flat-square" alt="Build">
 <img src="https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square" alt="Windows">
 <img src="https://img.shields.io/badge/Android-Universal-169b62?style=flat-square" alt="Android">
 <img src="https://img.shields.io/badge/License-GPLv3-3294ad?style=flat-square" alt="GPLv3">
 <img src="https://img.shields.io/badge/Price-Free-7545d1?style=flat-square" alt="Free">
 </p>
 <h2 align="center">Official Downloads</h2>
-<p align="center"><a href="https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.14.0%2B17/GET-ETV-2.14.0-Build-17-Setup.exe"><img src="https://img.shields.io/badge/Download-Windows%20Installer-0078D4?style=for-the-badge" alt="Download Windows installer"></a><br><a href="https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.14.0%2B17/GET-ETV-2.14.0-Build-17.apk"><img src="https://img.shields.io/badge/Download-Universal%20Android%20APK-169b62?style=for-the-badge" alt="Download Android APK"></a></p>
-<p align="center"><a href="https://poseidontv.net">Official website</a> · <a href="https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/tag/v2.14.0%2B17">Latest release</a> · <a href="https://github.com/badbubba-10000/Poseidon-TV-Releases/releases">All releases</a> · <a href="https://github.com/badbubba-10000/Poseidon-TV-Releases/issues">Report an issue</a></p>
+<p align="center"><a href="https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.15.0%2B18/Poseidon-TV-2.15.0-Build-18-Setup.exe"><img src="https://img.shields.io/badge/Download-Windows%20Installer-0078D4?style=for-the-badge" alt="Download Windows installer"></a><br><a href="https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.15.0%2B18/Poseidon-TV-2.15.0-Build-18.apk"><img src="https://img.shields.io/badge/Download-Universal%20Android%20APK-169b62?style=for-the-badge" alt="Download Android APK"></a></p>
+<p align="center"><a href="https://poseidontv.net">Official website</a> · <a href="https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/tag/v2.15.0%2B18">Latest release</a> · <a href="https://github.com/badbubba-10000/Poseidon-TV-Releases/releases">All releases</a> · <a href="https://github.com/badbubba-10000/Poseidon-TV-Releases/issues">Report an issue</a></p>
 
 ---
 
@@ -24,19 +24,41 @@ Formerly GET ETV, Poseidon TV is a free media player combining customizable dash
 
 | Information | Details |
 |---|---|
-| Latest published version | 2.14.0 |
-| Build | 17 |
-| Release | Poseidon TV 2.14.0 - Adaptive Experience Update |
-| Release tag | `v2.14.0+17` |
+| Latest published version | 2.15.0 |
+| Build | 18 |
+| Release | Poseidon TV 2.15.0 - Entertainment Experience Revolution Update |
+| Release tag | `v2.15.0+18` |
 | Distribution | GitHub Releases |
 | License | GNU GPLv3; see applicable notices |
 | Price | Free |
 
-> The current published downloads are Build 17 packages. The Poseidon TV Build 18 update will appear here after publication.
 
-[Release notes](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/tag/v2.14.0%2B17) · [Checksums](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.14.0%2B17/SHA256SUMS.txt) · [Corresponding source](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.14.0%2B17/GET-ETV-2.14.0-Build-17-Corresponding-Source.zip)
+[Release notes](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/tag/v2.15.0%2B18)
 
-## What's new
+<!-- BUILD18-ASSETS -->
+[Windows checksum](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.15.0%2B18/Poseidon-TV-2.15.0-Build-18-Setup.exe.sha256) | [Android checksum](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.15.0%2B18/Poseidon-TV-2.15.0-Build-18.apk.sha256) | Build 18 corresponding source and combined checksums are pending verification.
+<!-- /BUILD18-ASSETS -->
+
+## What's new — Build 18
+
+- Redesigned cinematic entertainment home interface.
+- Improved Streaming Hub screen layout.
+- Six customizable appearance presets.
+- Improved customizable dashboards and home rows.
+- Independent device-specific appearance and layout settings.
+- Improved interactive guided tutorial and spotlight positioning.
+- Improved navigation button appearance and customization.
+- Improved scrollbar behavior when interface tabs exceed the available window width.
+- Improved recent search history and search usability.
+- Updated Windows and Android installation packages.
+- Interface improvements for desktop, phone, tablet, Android TV and Google TV.
+
+- Official rebranding from GET ETV to Poseidon TV.
+- New ocean-inspired application identity, logos and icons.
+- Updated Windows installer and application branding.
+- Updated Android application branding.
+
+### Previously introduced improvements
 
 - Responsive interface and device-specific appearance controls.
 - Search artwork and mobile playback control improvements.
@@ -116,6 +138,8 @@ Android 8.0 (API 26) or newer is required, according to the existing compatibili
 
 ## Installation and updates
 
+**Known updater limitation:** Repository migration and renamed installer filenames may prevent automatic update checks or downloads in Build 18. Use the official Windows EXE or universal Android APK linked above, verify its individual SHA-256 checksum, back up settings, and install over the compatible existing installation without uninstalling first. A corrective application update is planned separately.
+
 ### Windows
 
 1. Download the Setup EXE and checksum from the official release.
@@ -142,14 +166,14 @@ Build 18 retains the previous Android application identity and signing continuit
 
 ## SHA-256 file verification
 
-Each release provides individual `.sha256` files and a combined `SHA256SUMS.txt`. These detect altered or incomplete downloads but do not substitute for trusted origin or digital signatures.
+Build 18 currently provides individual `.sha256` files. These detect altered or incomplete downloads but do not substitute for trusted origin or digital signatures.
 
 ```powershell
 Get-ChildItem -Filter "*.exe" -File | Get-FileHash -Algorithm SHA256
 Get-ChildItem -Filter "*.apk" -File | Get-FileHash -Algorithm SHA256
 ```
 
-Compare against the [published checksums](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.14.0%2B17/SHA256SUMS.txt). Do not install a file if its hash differs.
+Compare against the individual checksums in the release information above. Do not install a file if its hash differs.
 
 ## Frequently asked questions and troubleshooting
 
@@ -181,7 +205,7 @@ Poseidon TV is a media player only. It does not provide, host, sell or distribut
 
 Poseidon TV is derived from [BattleStation TV](https://github.com/badbubba-10000/BattleStation-TV) and IPTVMac, originally developed by Goelir and contributors. Applicable original copyright notices, GNU GPLv3 licensing, modification notices and third-party acknowledgements remain in force. Poseidon TV is independently maintained and is not endorsed by the original IPTVMac developers.
 
-Corresponding source for distributed GPL-covered software must be made available under the applicable license. GitHub-generated archives of this distribution repository are not necessarily the complete corresponding application source. Use the [corresponding source package](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.14.0%2B17/GET-ETV-2.14.0-Build-17-Corresponding-Source.zip) for the published release. See the original legal and license notices included with the packages.
+Corresponding source for distributed GPL-covered software must be made available under the applicable license. GitHub-generated archives of this distribution repository are not necessarily the complete corresponding application source. The Build 18 corresponding-source package is pending verification; see the release information above. See the original legal and license notices included with the packages.
 
 ## Distribution and support
 
