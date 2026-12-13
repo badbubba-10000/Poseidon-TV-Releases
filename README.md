@@ -18,7 +18,7 @@
 
 ## About Poseidon TV
 
-Formerly GET ETV, Poseidon TV is a free media player combining customizable dashboards, appearance controls, media organization and playback with an ocean-inspired identity. Users can personalize their experience without changing the official application name, logo or icon. Bring your own authorized media sources; subscriptions and content are not included.
+Poseidon TV is a free media player combining customizable dashboards, appearance controls, media organization and playback with an ocean-inspired identity. Users can personalize their experience without changing the official application name, logo or icon. Bring your own authorized media sources; subscriptions and content are not included.
 
 ## Release information
 
@@ -32,7 +32,7 @@ Formerly GET ETV, Poseidon TV is a free media player combining customizable dash
 | License | GNU GPLv3; see applicable notices |
 | Price | Free |
 
-> The current downloads are legacy GET ETV Build 17 packages. The Poseidon TV Build 18 update will appear here after publication.
+> The current published downloads are Build 17 packages. The Poseidon TV Build 18 update will appear here after publication.
 
 [Release notes](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/tag/v2.14.0%2B17) · [Checksums](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.14.0%2B17/SHA256SUMS.txt) · [Corresponding source](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.14.0%2B17/GET-ETV-2.14.0-Build-17-Corresponding-Source.zip)
 
@@ -136,7 +136,7 @@ Windows may display a publisher warning if the installer is not signed by a trus
 
 Use the same Universal APK. Transfer or download it to the device and open it using a compatible package installer. The interface adapts to supported device layouts.
 
-### Upgrading from GET ETV
+### Upgrading from previous versions
 
 Build 18 retains the previous Android application identity and signing continuity. New Windows installations use `PoseidonTV`; existing installations may retain their registered legacy directory for safe upgrades. Back up data before migrating. Never install BattleStation TV as an update to Poseidon TV.
 
@@ -145,8 +145,8 @@ Build 18 retains the previous Android application identity and signing continuit
 Each release provides individual `.sha256` files and a combined `SHA256SUMS.txt`. These detect altered or incomplete downloads but do not substitute for trusted origin or digital signatures.
 
 ```powershell
-Get-FileHash -LiteralPath '.\GET-ETV-2.14.0-Build-17-Setup.exe' -Algorithm SHA256
-Get-FileHash -LiteralPath '.\GET-ETV-2.14.0-Build-17.apk' -Algorithm SHA256
+Get-ChildItem -Filter "*.exe" -File | Get-FileHash -Algorithm SHA256
+Get-ChildItem -Filter "*.apk" -File | Get-FileHash -Algorithm SHA256
 ```
 
 Compare against the [published checksums](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.14.0%2B17/SHA256SUMS.txt). Do not install a file if its hash differs.
@@ -179,7 +179,7 @@ Poseidon TV is a media player only. It does not provide, host, sell or distribut
 
 ## Open source and attribution
 
-Poseidon TV (formerly GET ETV) is derived from [BattleStation TV](https://github.com/badbubba-10000/BattleStation-TV) and IPTVMac, originally developed by Goelir and contributors. Applicable original copyright notices, GNU GPLv3 licensing, modification notices and third-party acknowledgements remain in force. Poseidon TV is independently maintained and is not endorsed by the original IPTVMac developers.
+Poseidon TV is derived from [BattleStation TV](https://github.com/badbubba-10000/BattleStation-TV) and IPTVMac, originally developed by Goelir and contributors. Applicable original copyright notices, GNU GPLv3 licensing, modification notices and third-party acknowledgements remain in force. Poseidon TV is independently maintained and is not endorsed by the original IPTVMac developers.
 
 Corresponding source for distributed GPL-covered software must be made available under the applicable license. GitHub-generated archives of this distribution repository are not necessarily the complete corresponding application source. Use the [corresponding source package](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.14.0%2B17/GET-ETV-2.14.0-Build-17-Corresponding-Source.zip) for the published release. See the original legal and license notices included with the packages.
 
