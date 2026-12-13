@@ -18,7 +18,7 @@
 
 ## About Poseidon TV
 
-Poseidon TV is a free media player combining customizable dashboards, appearance controls, media organization and playback with an ocean-inspired identity. Users can personalize their experience without changing the official application name, logo or icon. Bring your own authorized media sources; subscriptions and content are not included.
+Formerly GET ETV, Poseidon TV is a free media player combining customizable dashboards, appearance controls, media organization and playback with an ocean-inspired identity. Users can personalize their experience without changing the official application name, logo or icon. Bring your own authorized media sources; subscriptions and content are not included.
 
 ## Release information
 
