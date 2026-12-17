@@ -213,3 +213,12 @@ This is the official public distribution repository for Poseidon TV. Private dev
 
 ---
 <p align="center"><strong>POSEIDON TV</strong><br>Free. Customizable. Ocean-inspired.</p>
+
+
+## Build 18 source code
+
+- [Sanitized source snapshot](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.15.0%2B18/Poseidon-TV-2.15.0-Build-18-Sanitized-Source.zip)
+- [Source SHA-256](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.15.0%2B18/Poseidon-TV-2.15.0-Build-18-Sanitized-Source.zip.sha256)
+- [SHA256SUMS.txt](https://github.com/badbubba-10000/Poseidon-TV-Releases/releases/download/v2.15.0%2B18/SHA256SUMS.txt)
+
+The sanitized snapshot was independently debug-built for Windows and Android. Exact corresponding-source verification remains pending.
